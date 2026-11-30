@@ -24,7 +24,7 @@ To use this template in your document, import the package at the top of your `.t
 
 ```typst
 // Initialize the template configuration
-#show: euler-math-theme.with(
+#show: euler-math.with(
   title: [Math Olympiad Team Selection Test],
   subtitle: [Final Exam],
   author: [Your Name]
